@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>autologin</title>
+<meta name="description" content="A personal Mac tool that signs its owner in to websites and reads one-time codes from the owner's email.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>autologin</strong><a href="./">Home</a><a href="privacy.html">Privacy policy</a></header>
+<main>
+<h1>autologin signs its owner in to websites</h1>
+<p>autologin is a personal command-line tool that runs on its owner's Mac. It opens the sign-in page of a website the owner has set up, fills in the owner's own login, and completes the email verification step.</p>
+<h2>Why it asks for Gmail access</h2>
+<p>Some websites send a one-time code by email. autologin uses read-only Gmail access (<code>gmail.readonly</code>) to find that message and enter the code on the website the owner is signing in to.</p>
+<ul>
+<li>It looks only for messages from the sender addresses set up for that website, received after the sign-in started.</li>
+<li>It cannot send, change or delete email.</li>
+<li>It runs only on the owner's computer. There is no server.</li>
+</ul>
+<h2>Who can use it</h2>
+<p>The tool is for its owner's own accounts. It is not offered to the public and has no sign-up.</p>
+<p>How Gmail data is handled is described in the <a href="privacy.html">privacy policy</a>.</p>
+</main>
+<footer>autologin is a personal tool. Questions: <a href="https://github.com/VladimirNedoroslev/autologin-site/issues">GitHub issues</a>.</footer>
+</body>
+</html>
